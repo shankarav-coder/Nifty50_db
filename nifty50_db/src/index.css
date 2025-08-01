@@ -1,0 +1,38 @@
+.option-container {
+  overflow-x: auto;
+}
+
+.option-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.option-table th,
+.option-table td {
+  padding: 6px 8px;
+}
+
+@media (max-width: 768px) {
+  .option-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .option-table {
+    min-width: 900px;
+  }
+  .option-table th,
+  .option-table td {
+    padding: 4px 6px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .metrics-bar {
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    gap: 8px;
+  }
+  .metrics-bar > div {
+    min-width: 45%;
+  }
+}
